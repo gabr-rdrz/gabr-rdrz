@@ -6,7 +6,7 @@ Focado em construir uma base sólida em algoritmos, lógica de programação e d
 
 ## Repositórios
 
-- **[Algoritmos2026-2](https://github.com/gabr-rdrz/Algoritmos2026-2)** — Exercícios práticos de lógica de programação, estruturas de repetição, arrays e algoritmos desenvolvidos em Java.
+- **[Algoritmos2026-2](https://github.com/gabr-rdrz/Algoritmos2026-2)** — Exercícios práticos de lógica de programação, estruturas de repetição e algoritmos desenvolvidos em Java.
 
 ## Contato
 
